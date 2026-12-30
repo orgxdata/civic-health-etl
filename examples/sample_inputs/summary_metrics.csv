@@ -1,0 +1,17 @@
+﻿Metric,Count
+Total Raw Source Records Preserved,14
+CMS NPPES Provider Registrations (provider_registrations.csv),8
+IRS Form 990 Nonprofit Filings (nonprofit_filings.csv),4
+Curated Seed Records (curated_seeds.csv),2
+Total Source-Backed Organizations (organizations.csv),14
+  - EIN-Backed Organizations,6
+  - Provisional NPI-Backed Organizations,8
+Unverified Same-Name Identity Link Candidates (identity_link_candidates.csv),1
+Address-Bearing Physical Sites (sites.csv),10
+Physical Sites Flagged at Shared Multi-Tenant Addresses,2
+Unique Normalized Physical Locations (geography_lookup_queue.csv),9
+  - Locations with Provisional Pima ZIP Indicator (TRUE),9
+  - Locations Confirmed in Pima County (FIPS 04019),0
+  - Locations Confirmed Outside Pima County,0
+Geographic Exceptions Logged (geography_exceptions.csv),14
+Unverified Seed Program Claims (programs.csv),2

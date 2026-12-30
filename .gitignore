@@ -1,0 +1,31 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Generated pipeline artifacts, caches, databases & exports
+/pima_bh_ecosystem.db
+/Pima_County_BH_Ecosystem_Master.xls
+/pima_bh_pipeline_bundle.zip
+/azbh_notion_complete_import_package.zip
+/census_geocode_cache.json
+notion_import_workspace/
+output/
+
+# Root-level harvested/generated CSVs (synthetic fixtures live in examples/sample_inputs/)
+/*.csv
+
+# Local secrets & environment files
+.env
+.env.*
+*.pem
+*.key
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

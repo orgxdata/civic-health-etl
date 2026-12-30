@@ -1,0 +1,3 @@
+﻿program_id,org_id,site_id,raw_record_id,program_name,service_category,verification_status,operational_status,accepts_ahcccs,permits_moud_suboxone,permits_moud_methadone,permits_controlled_adhd_meds,walk_in_intake,evidence_source_type,evidence_source_url
+PROG-A63C4B55C87A,ORG-D019CE063F5D,SITE-3A5A47EFE69F,RAW-6108E17C367B,Desert Valley Synthetic Legal Intake,Legal_Aid,UNVERIFIED_SEED,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNVERIFIED_SEED,https://example.org/synthetic-seeds/99-0000202
+PROG-D8D1173EBCD3,ORG-653CF880B261,SITE-C08505D8C711,RAW-7E20F5CAE008,Ocotillo Synthetic Outpatient MAT,MAT,UNVERIFIED_SEED,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNKNOWN,UNVERIFIED_SEED,https://example.org/synthetic-seeds/99-0000201
